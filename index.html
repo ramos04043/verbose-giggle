@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurix AI – Where Voice Meets Automation</title>
+    <meta
+      name="description"
+      content="Aurix AI lets businesses build AI voice agents that answer calls, talk with customers, and trigger real workflows automatically."
+    />
+    <link rel="icon" type="image/jpeg" href="aurixlogo.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-root">
+      <header class="nav">
+        <div class="nav-inner">
+          <a href="#hero" class="nav-logo">
+            <img src="aurixlogo.jpeg" alt="Aurix AI logo" class="nav-logo-img" />
+            <span class="nav-logo-text">Aurix AI</span>
+          </a>
+          <nav class="nav-links">
+            <a href="#problem">Why Aurix</a>
+            <a href="#features">What It Does</a>
+            <a href="#demo">Flow</a>
+            <a href="#waitlist" class="nav-cta">Join Waitlist</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section id="hero" class="section hero">
+          <div class="hero-grid">
+            <div class="hero-copy animate-fade-up">
+              <p class="eyebrow">AI Voice Automation Platform</p>
+              <h1 class="hero-title">Aurix AI</h1>
+              <p class="hero-tagline">Where Voice Meets Automation</p>
+              <div class="usp-pill-row">
+                <span class="pill pill-usp">Connecting live voice to real automation</span>
+              </div>
+              <p class="hero-description">
+                Voice-native AI that answers calls, understands intent, and instantly
+                triggers workflows in your tools — so every conversation can take action.
+              </p>
+              <div class="trust-row">
+                <span>Early access</span>
+                <span class="dot-sep">•</span>
+                <span>No spam</span>
+                <span class="dot-sep">•</span>
+                <span>Cancel anytime</span>
+                <span class="dot-sep">•</span>
+                <span class="price-note">₹1.5–₹2 / minute</span>
+              </div>
+              <div class="hero-actions">
+                <button class="btn btn-primary" data-scroll-target="#waitlist">
+                  Join the Waitlist
+                </button>
+              </div>
+              <div class="hero-meta hero-meta-minimal">
+                <span class="pill">Where Voice Meets Automation</span>
+              </div>
+              <div class="built-for-row" aria-label="Built for">
+                <span class="chip">Support</span>
+                <span class="chip">Sales</span>
+                <span class="chip">Bookings</span>
+                <span class="chip">Ops</span>
+              </div>
+            </div>
+            <div class="hero-visual animate-fade-up-delayed">
+              <div class="hero-card">
+                <div class="hero-wave"></div>
+                <div class="hero-card-header">
+                  <span class="hero-card-title">Live Voice Agent</span>
+                  <span class="hero-card-status">● Online</span>
+                </div>
+                <div class="hero-conversation">
+                  <div class="bubble bubble-user">
+                    “Hey Aurix, can you reschedule tomorrow’s client demo?”
+                  </div>
+                  <div class="bubble bubble-agent">
+                    “Absolutely. I’ll notify the client, update your CRM, and send a new
+                    calendar invite.”
+                  </div>
+                  <div class="workflow-chip-row">
+                    <span class="workflow-chip">Update CRM</span>
+                    <span class="workflow-chip">Send Email</span>
+                    <span class="workflow-chip">Sync Calendar</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Waitlist (primary focus) -->
+        <section id="waitlist" class="section section-alt animate-fade-up">
+          <div class="waitlist-grid">
+            <div class="waitlist-form-card">
+              <form
+                id="waitlist-form"
+                method="POST"
+                action="https://formspree.io/f/mjgawdlq"
+                novalidate
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="Aurix AI Waitlist – New signup"
+                />
+                <input type="hidden" id="utm_source" name="utm_source" value="" />
+                <input type="hidden" id="utm_medium" name="utm_medium" value="" />
+                <input type="hidden" id="utm_campaign" name="utm_campaign" value="" />
+                <input type="hidden" id="utm_content" name="utm_content" value="" />
+                <input type="hidden" id="utm_term" name="utm_term" value="" />
+                <div class="form-row">
+                  <label for="name">Name<span class="required">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="Alex Johnson"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="email">Email<span class="required">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="you@company.com"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="company">Company Name</label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    placeholder="Aurix Labs"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+1 (555) 000-0000"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="usage">How do you plan to use Aurix AI?</label>
+                  <select id="usage" name="usage">
+                    <option value="">Select an option</option>
+                    <option>Customer Support</option>
+                    <option>Sales Calls</option>
+                    <option>Appointment Booking</option>
+                    <option>Lead Qualification</option>
+                    <option>Automation Workflows</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-row form-row-inline">
+                  <label class="checkbox">
+                    <input type="checkbox" id="request_demo" name="request_demo" />
+                    <span>Request a demo call</span>
+                  </label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                  Join the Waitlist
+                </button>
+                <p id="form-message" class="form-message" aria-live="polite"></p>
+              </form>
+              <div id="success-card" class="success-card" hidden>
+                <div class="success-title">You’re in.</div>
+                <div class="success-sub">
+                  Thanks for joining the Aurix AI waitlist. We’ll reach out when early access is available.
+                </div>
+              </div>
+            </div>
+            <div class="waitlist-copy">
+              <h2>Join the Aurix AI waitlist</h2>
+              <p>Be first in line for voice agents that plug into real workflows.</p>
+              <p class="micro-note">Starting estimate: ₹1.5–₹2 per minute of voice usage.</p>
+              <ul class="waitlist-benefits">
+                <li>Never miss a customer call</li>
+                <li>Trigger actions in your CRM and tools</li>
+                <li>Built for support, sales, and ops</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- How it works (minimal) -->
+        <section id="how" class="section animate-fade-up">
+          <div class="how-grid">
+            <div class="how-step">
+              <div class="how-kicker">01</div>
+              <div class="how-title">Call comes in</div>
+              <div class="how-desc">Aurix answers instantly.</div>
+            </div>
+            <div class="how-step">
+              <div class="how-kicker">02</div>
+              <div class="how-title">Understands intent</div>
+              <div class="how-desc">Extracts the details in real time.</div>
+            </div>
+            <div class="how-step">
+              <div class="how-kicker">03</div>
+              <div class="how-title">Triggers workflow</div>
+              <div class="how-desc">Updates CRM, calendars, and messages.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Problem (minimal) -->
+        <section id="problem" class="section animate-fade-up">
+          <div class="section-header">
+            <h2>Voice is disconnected from your systems.</h2>
+            <p>
+              Calls happen in one place, automation lives in another. Aurix sits in the
+              middle and connects voice directly to your workflows.
+            </p>
+          </div>
+        </section>
+
+        <!-- Features (minimal) -->
+        <section id="features" class="section animate-fade-up">
+          <div class="features-grid">
+            <article class="feature-card">
+              <h3>AI Voice Agents</h3>
+              <p>Answer, understand, and respond like a human on every call.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Voice → Automation</h3>
+              <p>Turn conversations into live actions across your CRM and internal tools.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Fast Setup</h3>
+              <p>Ship a working voice agent in days, not complex projects.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Demo (minimal) -->
+        <section id="demo" class="section section-alt animate-fade-up">
+          <div class="demo-layout">
+            <div class="demo-panel">
+              <h3>From call to workflow</h3>
+              <p class="demo-sub">
+                A customer speaks. Aurix understands intent and fills in the details.
+              </p>
+            </div>
+            <div class="demo-panel">
+              <h3>From workflow to result</h3>
+              <p class="demo-sub">
+                Your tools update, messages go out, and the customer is done — no manual
+                follow‑up.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-main">
+            <div class="footer-brand">
+              <span class="footer-logo">Aurix AI</span>
+              <span class="footer-tagline">Where Voice Meets Automation</span>
+            </div>
+            <div class="footer-meta">
+              <span>Website: <a href="https://aurix-ai.in" target="_blank" rel="noreferrer">aurix-ai.in</a></span>
+              <span>Email: <a href="mailto:aaurixai@gmail.com">aaurixai@gmail.com</a></span>
+            </div>
+          </div>
+          <p class="footer-copy">
+            © <span id="year"></span> Aurix AI. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
